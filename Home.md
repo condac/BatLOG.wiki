@@ -3,6 +3,8 @@ Welcome to the BatLOG wiki!
 # Quick guide
 This app is made to keep track of how much you have used your battery. All data is saved to your external storage in your phone so you can easy make backups of the data. Look for the BatLog folder in the same folder as the DCIM folder is located.  This is important because your phone will not survive long compared to how long you want your records of your battery history. 
 
+All logged data is saved as csv files and json files for configurations. So you can open the csv file in your favorite spreadsheet program and do plots and statistics 
+
 ## Add battery
 When you start the app the first time it is empty. To add a new battery click the + sign in the lower right corner. 
 You have a few fields you can fill in here. Fields with a Star * is mandatory fields. All fields can be changed afterwards **except the ID**. 
@@ -39,4 +41,8 @@ Do not worry. If you add a cycle and don't add any to the fields it will use an 
 So if you have an old battery you can add one cycle and enter mAh value that represent the average how you have used the battery on the previous 100 cycles, then go to edit battery and change cycles to 100 and it will take that value and average it over the 100 cycles. And when you add more values the average value will get better for the 100 cycles with no values. 
 
 ### The Total capacity field
-This field is used to log the health of your battery. Here you should enter the total capacity the battery have left when used from full charge to empty. This value is used to calculate the total
+This field is used to log the health of your battery. Here you should enter the total capacity the battery have left when used from full charge to empty. This value is used to calculate Life left in battery compared to what is stated on the marking on the battery. At the moment only the last entered value is used for calculations, But all values you enter over time is saved so you can plot this value with your computer if you open the csv files. And in the future the app might have some own functions for this. 
+
+Best way to calculate this field is to charge the battery full and then do a discharge in your charger to measure the total mAh capacity. Do this in a controlled way so when you do this the next time you do it the same way. 
+
+You can also use the battery until it is empty and then charge it full and enter that value. But this have some issues. When charging a battery some of the energy the charger put in the battery escape as heat and the older the battery gets the more heat it will produce but the charger can't tell if the mAh it calculates was used in the charge turned into heat or was stored in the battery. 
